@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Imagen del cómic -->
+        <ImageView
+            android:id="@+id/imageDetail"
+            android:layout_width="250dp"
+            android:layout_height="350dp"
+            android:layout_marginTop="60dp"
+            android:layout_marginBottom="20dp"
+            android:scaleType="centerCrop"
+            android:elevation="4dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/titleDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Título del Cómic"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="6dp" />
+
+        <!-- Autor -->
+        <TextView
+            android:id="@+id/authorDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Autor"
+            android:textSize="16sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Editorial -->
+        <TextView
+            android:id="@+id/editorialComic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:text="Editorial de comic"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginBottom="6dp" />
+
+        <!-- Precio -->
+        <TextView
+            android:id="@+id/priceDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$9.99"
+            android:textStyle="bold"
+            android:textColor="@android:color/holo_green_dark"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Descripción -->
+        <TextView
+            android:id="@+id/descDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descripción del cómic..."
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:lineSpacingExtra="6dp"
+            android:padding="12dp"
+            android:background="#F5F5F5"
+            android:elevation="2dp"
+            android:layout_marginBottom="40dp" />
+
+    </LinearLayout>
+</ScrollView>
